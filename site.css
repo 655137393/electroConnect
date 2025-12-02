@@ -1,0 +1,142 @@
+body{
+
+}header{
+   text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+     position: fixed;
+     width: 100%;
+     z-index: 1000;
+     top: 0;
+     left: 0;
+     
+    
+}
+.accueil{
+ 
+    gap: 90px;
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+
+    
+   
+}
+.btn1{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}.accueil .img {
+    margin-top: 100px;
+    display: flex;
+    flex-wrap: wrap;
+
+   
+    
+}
+.accueil .text h1{
+    margin-top: 100px;
+}.accueil .text p{
+    font-size: 25px;
+   
+}
+header .logo{
+    padding: 5px 35px;
+}
+header button{
+    display: none;
+}.nav{
+    display: flex;
+    
+}#trouver_un_electricien .flex1, .flex2, .flex3, .flex4, .flex5, .flex6, .flex7, .flex8 , .flex9{
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+       background: #fff;
+       width: 300px;
+       height:350px;
+       align-items:center ;
+       text-align: center;
+       justify-content: center;
+       
+}.btn{
+    text-decoration: none;
+    color:white;
+    background-color: black;
+    border-radius: 10px;
+    align-items: center;
+  text-align: center;
+       justify-content: center;
+       padding: 5px;
+
+}.texto{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#trouver_un_electricien h1{
+    align-items: center;
+text-align: center;
+justify-content: center;}
+#trouver_un_electricien{
+ display: flex;  
+ align-items: center;
+ text-align: center;
+ flex-wrap: wrap;
+ gap: 30px;
+  align-items: center;
+  text-align: center;
+       justify-content: center;
+
+
+
+}#trouver_un_electricien .texto{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+nav .liens a{
+    text-decoration: none;
+   font-size: 18px;
+   color: black;
+   margin: 10px;
+}nav a:hover{
+    color: orange;
+} @media screen and (max-width:600px){
+    header button{
+    display: block;
+    }
+   nav .liens{
+   
+        display: none;
+        flex-direction: column;
+        top: 60px; 
+        position: absolute; 
+        left: 0; 
+        width: 100%;
+        background: #fff;
+        z-index: 100;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  
+    }
+   
+        
+    header{
+        gap: 30px;
+         display: flex;
+        flex-wrap: wrap;
+    }.accueil .img .image{
+    margin-top: 100px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+     margin-top: 0px;
+}
+   
+
+}
+
+

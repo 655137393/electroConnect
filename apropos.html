@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="site.css">
+</head>
+<style>
+    .center{
+        justify-content: center;
+        display: flex;
+        flex-wrap: wrap;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+          margin-top: 150px;
+          background-color: black;
+          padding: 5px;
+          border-radius: 40px;
+          text-align: center;
+          align-items: center;
+        
+    }p{
+        color: white;
+    }
+</style>
+<body>
+ <header>
+<div class="logo"><h2>ElectConnect.Fr</h2></div>
+<button onclick="menu()">☰</button>
+<nav>
+    
+    <div class="liens" id="menu">
+        <a href="index.html" >accueil</a>
+       <a href="" >apropos</a>
+       <a href="https://wa.me/237655137393">contact</a>
+   </div>
+</nav>
+ <script>function menu(){let m=document.getElementById("menu");m.style.display=m.style.display=="flex"?"none":"flex";}</script>
+    </header>
+
+<div class="center">
+    <p>Bienvenue sur ElectroConnect, la plateforme dédiée aux électriciens pour se connecter facilement et rapidement. <br> Que vous cherchiez un expert qualifié ou que vous soyez électricien à la recherche de nouveaux contacts, <br> ElectroConnect est là pour vous. 
+
+Sur notre site,<br> retrouvez une liste complète des électriciens classés selon vos critères : zone géographique, spécialité, disponibilité, et plus encore. <br> Grâce à notre interface simple, vous pouvez parcourir la liste des électriciens et choisir celui qui correspond parfaitement à vos besoins. <br>
+
+Chaque profil contient toutes les informations essentielles, <br> vous permettant de contacter directement l’électricien via notre système sécurisé. Plus besoin de perdre du temps à chercher des contacts sur différents réseaux. <br>
+
+ElectroConnect facilite la mise en relation en fonction de vos préférences. <br> Que vous soyez un particulier, une entreprise ou un professionnel, <br> trouvez l’électricien idéal en quelques clics.</p>
+</div></body>
+</html>
